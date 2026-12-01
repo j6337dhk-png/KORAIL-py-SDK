@@ -15,7 +15,7 @@ from korail_py_sdk.models.records import REGISTRY, restore
 from korail_py_sdk.protocol.schema import load
 from korail_py_sdk.transport.http import KorailHttpClient
 
-CASES = json.loads((Path(__file__).parent / "fixtures/synthetic-cases.json").read_text())
+CASES = json.loads((Path(__file__).parent / "fixtures/synthetic-cases.json").read_text(encoding="utf-8"))
 TRANSACTIONS = [
     "reserve",
     "reserve_transfer",

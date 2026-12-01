@@ -488,7 +488,7 @@ def test_invalid_first_cancellation_stage_never_sends_second_stage(clock, value)
 
     from korail_py_sdk.models.records import restore
 
-    cases = json.loads((Path(__file__).parent / "fixtures/synthetic-cases.json").read_text())
+    cases = json.loads((Path(__file__).parent / "fixtures/synthetic-cases.json").read_text(encoding="utf-8"))
     case = cases["cancel_unpaid_hold"]
     seen = []
 

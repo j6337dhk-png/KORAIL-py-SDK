@@ -11,7 +11,7 @@ import pytest
 import korail_py_sdk as api
 from korail_py_sdk.models.records import restore
 
-CASES = json.loads((Path(__file__).parents[1] / "tests" / "fixtures" / "synthetic-cases.json").read_text())
+CASES = json.loads((Path(__file__).parents[1] / "tests" / "fixtures" / "synthetic-cases.json").read_text(encoding="utf-8"))
 
 
 @pytest.mark.parametrize("operation", sorted(CASES))

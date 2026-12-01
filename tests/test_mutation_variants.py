@@ -13,8 +13,8 @@ import korail_py_sdk as api
 from korail_py_sdk.models.records import restore
 
 DATA = Path(__file__).parents[1] / "tests" / "fixtures"
-VARIANTS = json.loads((DATA / "variant-cases.json").read_text())
-BASE = json.loads((DATA / "synthetic-cases.json").read_text())
+VARIANTS = json.loads((DATA / "variant-cases.json").read_text(encoding="utf-8"))
+BASE = json.loads((DATA / "synthetic-cases.json").read_text(encoding="utf-8"))
 
 
 def encode(obj):

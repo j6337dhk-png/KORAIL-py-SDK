@@ -17,12 +17,12 @@ from korail_py_sdk.security.declaration import DeclarationTokenProvider, encode_
 from korail_py_sdk.security.signing import PreparedRequestSigner
 
 DATA = Path(__file__).parent / "fixtures"
-VECTORS = json.loads((DATA / "declaration-vectors.json").read_text())["vectors"]
-_REFERENCE = json.loads((DATA / "reservation-compatibility.json").read_text())
+VECTORS = json.loads((DATA / "declaration-vectors.json").read_text(encoding="utf-8"))["vectors"]
+_REFERENCE = json.loads((DATA / "reservation-compatibility.json").read_text(encoding="utf-8"))
 RESERVATIONS = [
     {**case, "arguments": {**_REFERENCE["base_arguments"], **case["arguments"]}} for case in _REFERENCE["cases"]
 ]
-CASES = json.loads((DATA / "synthetic-cases.json").read_text())
+CASES = json.loads((DATA / "synthetic-cases.json").read_text(encoding="utf-8"))
 RESPONSE = CASES["reserve"]["reference"]["exchanges"][1]["response"]
 
 
