@@ -14,8 +14,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -293,8 +293,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -572,8 +572,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -851,8 +851,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -1139,8 +1139,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -1427,8 +1427,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -1715,8 +1715,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -2003,8 +2003,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -2291,8 +2291,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -2579,8 +2579,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -2867,8 +2867,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -3155,8 +3155,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -3443,8 +3443,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -3731,8 +3731,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -3814,8 +3814,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -3897,8 +3897,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -3980,8 +3980,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -4063,8 +4063,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -4382,8 +4382,8 @@
           "menu_id": "11",
           "departure_date": "20990102",
           "departure_time": "090000",
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "train_group_code": "100",
           "room_class_code": "1",
           "seat_attribute_code": "015",
@@ -4440,10 +4440,10 @@
             "090000"
           ],
           "dptRsStnNm": [
-            "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed"
+            "출발시험역"
           ],
           "arvRsStnNm": [
-            "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed"
+            "도착시험역"
           ],
           "trnGpCd": [
             "100"
@@ -4602,8 +4602,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -4876,8 +4876,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -4954,8 +4954,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -5214,7 +5214,7 @@
     }
   },
   {
-    "label": "reserve:STANDBYSPECIAL",
+    "label": "reserve:STANDBYSPECIAL_EXPERIMENTAL_SYNTHETIC",
     "method": "reserve",
     "arguments": {
       "train": {
@@ -5228,8 +5228,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -5287,9 +5287,205 @@
         "member": "SPECIAL"
       }
     },
-    "events": [],
-    "error": "KorailProtocolError",
-    "result": null
+    "events": [
+      {
+        "method": "POST",
+        "path": "/ts.wseq",
+        "content_type": "application/x-www-form-urlencoded",
+        "query": {
+          "opcode": [
+            "5101"
+          ],
+          "sid": [
+            "service_1"
+          ],
+          "aid": [
+            "act_14"
+          ]
+        },
+        "form": {}
+      },
+      {
+        "method": "POST",
+        "path": "/classes/com.korail.mobile.certification.TicketReservation",
+        "content_type": "application/x-www-form-urlencoded",
+        "query": {},
+        "form": {
+          "Device": [
+            "AD"
+          ],
+          "Version": [
+            "250601003"
+          ],
+          "AppVersion": [
+            "7.0.10"
+          ],
+          "Key": [
+            "SYNTHETIC-APP-KEY"
+          ],
+          "txtMenuId": [
+            "11"
+          ],
+          "txtJobId": [
+            "1102"
+          ],
+          "hidFreeFlg": [
+            "N"
+          ],
+          "txtStndFlg": [
+            "N"
+          ],
+          "txtTotPsgCnt": [
+            "1"
+          ],
+          "txtSeatAttCd1": [
+            "000"
+          ],
+          "txtSeatAttCd2": [
+            "000"
+          ],
+          "txtSeatAttCd3": [
+            "000"
+          ],
+          "txtSeatAttCd4": [
+            "015"
+          ],
+          "txtSeatAttCd5": [
+            "000"
+          ],
+          "txtJrnyCnt": [
+            "1"
+          ],
+          "txtCompaCnt1": [
+            "1"
+          ],
+          "txtPsgTpCd1": [
+            "1"
+          ],
+          "txtDiscKndCd1": [
+            "000"
+          ],
+          "txtJrnyTpCd1": [
+            "11"
+          ],
+          "txtJrnySqno1": [
+            "001"
+          ],
+          "txtTrnNo1": [
+            "90001"
+          ],
+          "txtTrnClsfCd1": [
+            "00"
+          ],
+          "txtTrnGpCd1": [
+            "100"
+          ],
+          "txtRunDt1": [
+            "20990102"
+          ],
+          "txtDptDt1": [
+            "20990102"
+          ],
+          "txtDptTm1": [
+            "090000"
+          ],
+          "txtDptRsStnCd1": [
+            "9901"
+          ],
+          "txtDptStnConsOrdr1": [
+            "1"
+          ],
+          "txtDptStnRunOrdr1": [
+            "1"
+          ],
+          "txtArvRsStnCd1": [
+            "9903"
+          ],
+          "txtArvStnConsOrdr1": [
+            "3"
+          ],
+          "txtArvStnRunOrdr1": [
+            "3"
+          ],
+          "txtChgFlg1": [
+            "N"
+          ],
+          "txtPsrmClCd1": [
+            "2"
+          ]
+        }
+      },
+      {
+        "method": "POST",
+        "path": "/ts.wseq",
+        "content_type": "application/x-www-form-urlencoded",
+        "query": {
+          "opcode": [
+            "5004"
+          ],
+          "key": [
+            "SYNTHETIC-QUEUE"
+          ]
+        },
+        "form": {}
+      }
+    ],
+    "error": null,
+    "result": {
+      "model": "ReservationHoldResponse",
+      "fields": {
+        "h_msg_cd": "IRZ000001",
+        "h_msg_txt": "synthetic",
+        "str_result": "SUCC",
+        "raw": {
+          "strResult": "SUCC",
+          "h_msg_cd": "IRZ000001",
+          "h_msg_txt": "synthetic",
+          "h_pnr_no": "SYNTHETIC-PNR",
+          "h_jrny_cnt": "1",
+          "h_wct_no": "SYNTHETIC-WINDOW",
+          "h_tmp_job_sqno1": "1",
+          "h_tmp_job_sqno2": "2",
+          "h_tot_prc": "1000",
+          "h_rcvd_amt": "1000",
+          "f8_marker": "recalculate_price"
+        },
+        "pnr_no": "SYNTHETIC-PNR",
+        "journey_count": "1",
+        "window_no": "SYNTHETIC-WINDOW",
+        "temporary_job_sequence_1": "1",
+        "temporary_job_sequence_2": "2",
+        "payment_flag": null,
+        "payment_message": null,
+        "payment_deadline_message": null,
+        "payment_deadline_notice": null,
+        "payment_deadline_date": null,
+        "payment_deadline_time": null,
+        "total_fare": null,
+        "total_price": "1000",
+        "received_amount": null,
+        "journeys": {
+          "sequence": "tuple",
+          "items": []
+        },
+        "total_discount_amount": null,
+        "customer_management_no": null,
+        "mandatory_message": null,
+        "additional_service_flag": null,
+        "disability_certificate_number": null,
+        "pre_settlement_target_flag": null,
+        "family_info_confirm_flag": null,
+        "special_room_fare": null,
+        "issue_possible_date": null,
+        "issue_possible_time": null,
+        "passengers": {
+          "sequence": "tuple",
+          "items": []
+        },
+        "payable": false,
+        "cart_addition": null
+      }
+    }
   },
   {
     "label": "reserve:SEAT_DESIGNATEDGENERAL",
@@ -5306,8 +5502,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -5384,8 +5580,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -5462,8 +5658,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -5736,8 +5932,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -6010,8 +6206,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -6327,8 +6523,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -6416,8 +6612,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -6683,8 +6879,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -6950,8 +7146,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -7217,8 +7413,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -7484,8 +7680,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -7558,8 +7754,8 @@
               "departure_time": "090000",
               "arrival_time": "100000",
               "raw": {},
-              "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-              "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+              "departure_station_name": "출발시험역",
+              "arrival_station_name": "도착시험역",
               "run_date": "20990102",
               "train_class_code": "00",
               "departure_run_order": "1",
@@ -7619,8 +7815,8 @@
               "departure_time": "101000",
               "arrival_time": "110000",
               "raw": {},
-              "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-              "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+              "departure_station_name": "출발시험역",
+              "arrival_station_name": "도착시험역",
               "run_date": "20990102",
               "train_class_code": "00",
               "departure_run_order": "2",
@@ -7954,8 +8150,8 @@
               "departure_time": "090000",
               "arrival_time": "100000",
               "raw": {},
-              "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-              "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+              "departure_station_name": "출발시험역",
+              "arrival_station_name": "도착시험역",
               "run_date": "20990102",
               "train_class_code": "00",
               "departure_run_order": "1",
@@ -8015,8 +8211,8 @@
               "departure_time": "101000",
               "arrival_time": "110000",
               "raw": {},
-              "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-              "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+              "departure_station_name": "출발시험역",
+              "arrival_station_name": "도착시험역",
               "run_date": "20990102",
               "train_class_code": "00",
               "departure_run_order": "2",
@@ -8359,8 +8555,8 @@
               "departure_time": "090000",
               "arrival_time": "100000",
               "raw": {},
-              "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-              "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+              "departure_station_name": "출발시험역",
+              "arrival_station_name": "도착시험역",
               "run_date": "20990102",
               "train_class_code": "00",
               "departure_run_order": "1",
@@ -8420,8 +8616,8 @@
               "departure_time": "101000",
               "arrival_time": "110000",
               "raw": {},
-              "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-              "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+              "departure_station_name": "출발시험역",
+              "arrival_station_name": "도착시험역",
               "run_date": "20990102",
               "train_class_code": "00",
               "departure_run_order": "2",
@@ -8764,8 +8960,8 @@
               "departure_time": "090000",
               "arrival_time": "100000",
               "raw": {},
-              "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-              "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+              "departure_station_name": "출발시험역",
+              "arrival_station_name": "도착시험역",
               "run_date": "20990102",
               "train_class_code": "00",
               "departure_run_order": "1",
@@ -8825,8 +9021,8 @@
               "departure_time": "101000",
               "arrival_time": "110000",
               "raw": {},
-              "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-              "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+              "departure_station_name": "출발시험역",
+              "arrival_station_name": "도착시험역",
               "run_date": "20990102",
               "train_class_code": "00",
               "departure_run_order": "2",
@@ -8913,8 +9109,8 @@
               "departure_time": "090000",
               "arrival_time": "100000",
               "raw": {},
-              "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-              "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+              "departure_station_name": "출발시험역",
+              "arrival_station_name": "도착시험역",
               "run_date": "20990102",
               "train_class_code": "00",
               "departure_run_order": "1",
@@ -8974,8 +9170,8 @@
               "departure_time": "101000",
               "arrival_time": "110000",
               "raw": {},
-              "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-              "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+              "departure_station_name": "출발시험역",
+              "arrival_station_name": "도착시험역",
               "run_date": "20990102",
               "train_class_code": "00",
               "departure_run_order": "2",
@@ -9062,8 +9258,8 @@
               "departure_time": "090000",
               "arrival_time": "100000",
               "raw": {},
-              "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-              "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+              "departure_station_name": "출발시험역",
+              "arrival_station_name": "도착시험역",
               "run_date": "20990102",
               "train_class_code": "00",
               "departure_run_order": "1",
@@ -9123,8 +9319,8 @@
               "departure_time": "101000",
               "arrival_time": "110000",
               "raw": {},
-              "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-              "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+              "departure_station_name": "출발시험역",
+              "arrival_station_name": "도착시험역",
               "run_date": "20990102",
               "train_class_code": "00",
               "departure_run_order": "2",
@@ -9452,8 +9648,8 @@
               "departure_time": "090000",
               "arrival_time": "100000",
               "raw": {},
-              "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-              "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+              "departure_station_name": "출발시험역",
+              "arrival_station_name": "도착시험역",
               "run_date": "20990102",
               "train_class_code": "00",
               "departure_run_order": "1",
@@ -9513,8 +9709,8 @@
               "departure_time": "101000",
               "arrival_time": "110000",
               "raw": {},
-              "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-              "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+              "departure_station_name": "출발시험역",
+              "arrival_station_name": "도착시험역",
               "run_date": "20990102",
               "train_class_code": "00",
               "departure_run_order": "2",
@@ -9886,8 +10082,8 @@
               "departure_time": "090000",
               "arrival_time": "100000",
               "raw": {},
-              "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-              "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+              "departure_station_name": "출발시험역",
+              "arrival_station_name": "도착시험역",
               "run_date": "20990102",
               "train_class_code": "00",
               "departure_run_order": "1",
@@ -9947,8 +10143,8 @@
               "departure_time": "101000",
               "arrival_time": "110000",
               "raw": {},
-              "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-              "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+              "departure_station_name": "출발시험역",
+              "arrival_station_name": "도착시험역",
               "run_date": "20990102",
               "train_class_code": "00",
               "departure_run_order": "2",
@@ -10008,8 +10204,8 @@
               "departure_time": "101000",
               "arrival_time": "110000",
               "raw": {},
-              "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-              "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+              "departure_station_name": "출발시험역",
+              "arrival_station_name": "도착시험역",
               "run_date": "20990102",
               "train_class_code": "00",
               "departure_run_order": "2",
@@ -10080,8 +10276,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -10435,8 +10631,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -10790,8 +10986,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -11145,8 +11341,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -11500,8 +11696,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -11855,8 +12051,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -18328,8 +18524,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",
@@ -18412,8 +18608,8 @@
           "departure_time": "090000",
           "arrival_time": "110000",
           "raw": {},
-          "departure_station_name": "\ucd9c\ubc1c\uc2dc\ud5d8\uc5ed",
-          "arrival_station_name": "\ub3c4\ucc29\uc2dc\ud5d8\uc5ed",
+          "departure_station_name": "출발시험역",
+          "arrival_station_name": "도착시험역",
           "run_date": "20990102",
           "train_class_code": "00",
           "departure_run_order": "1",

@@ -113,8 +113,8 @@ def _reservation(name, arguments, form):
     if name == "reserve":
         cabin = _value(arguments["seat_class"])
         train = arguments["train"]
-        if _value(job) == "1102" and cabin != "1":
-            raise E.KorailProtocolError("Standby reservations require a general cabin")
+        if _value(job) == "1102" and cabin not in {"1", "2"}:
+            raise E.KorailProtocolError("Invalid standby cabin")
         if _value(job) == "1101" and not (
             train.has_general_seat() if cabin == "1" else train.has_special_seat()
         ):

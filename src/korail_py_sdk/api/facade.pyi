@@ -49,6 +49,16 @@ class ReservationResource:
         job_type: KorailReservationJobType = ...,
         option: KorailReserveOption | None = ...,
     ) -> ReservationHoldResponse: ...
+
+    def create_standby(
+        self,
+        train: TrainSummary,
+        *,
+        passengers: KorailPassengerCounts | None = ...,
+        option: KorailReserveOption = ...,
+        sms_notify: bool = ...,
+        phone_no: str | None = ...,
+    ) -> tuple[ReservationHoldResponse, BaseKorailResponse]: ...
     def find(self, pnr_no: str) -> ReservationHoldResponse: ...
     def detail(self, hold: ReservationHoldResponse | str) -> TicketReservationDetailResponse: ...
     def all(self) -> ReservationHistoryResponse: ...

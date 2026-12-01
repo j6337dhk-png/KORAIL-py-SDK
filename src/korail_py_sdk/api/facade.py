@@ -139,6 +139,75 @@ class ReservationResource:
             train, passengers=passengers, seat_class=seat_class or KorailSeatClass.GENERAL, job_type=job_type
         )
 
+
+    def create_standby(
+        self,
+        train,
+        *,
+        passengers=None,
+        option=KorailReserveOption.GENERAL_ONLY,
+        sms_notify=False,
+        phone_no=None,
+    ):
+        from korail_py_sdk.services.standby import standby_class_change
+
+        allow_change = standby_class_change(option)
+        cabin = (
+            KorailSeatClass.SPECIAL
+            if option == KorailReserveOption.SPECIAL_ONLY
+            else KorailSeatClass.GENERAL
+        )
+
+        if type(sms_notify) is not bool:
+            raise TypeError("sms_notify must be bool")
+
+        if sms_notify and (
+            not isinstance(phone_no, str)
+            or not phone_no.strip()
+        ):
+            raise ValueError("SMS phone number required")
+
+        if not train.has_waiting_list():
+            raise E.KorailProtocolError(
+                "Train has no available standby"
+            )
+
+        hold = self.client.reserve(
+            train,
+            passengers=passengers,
+            seat_class=cabin,
+            job_type=KorailReservationJobType.STANDBY,
+        )
+
+        if (
+            hold.str_result != "SUCC"
+            or not hold.pnr_no
+            or hold.payable is not False
+        ):
+            raise E.KorailProtocolError(
+                "Invalid standby hold; check reservation history"
+            )
+
+        try:
+            confirmation = self.client.confirm_standby_hold(
+                hold,
+                allow_seat_class_change=allow_change,
+                sms_notify=sms_notify,
+                phone_no=phone_no,
+            )
+
+            if confirmation.str_result != "SUCC":
+                raise E.KorailProtocolError(
+                    "Standby confirmation unsuccessful"
+                )
+        except Exception as error:
+            error.add_note(
+                "Standby hold may exist; check history before retry"
+            )
+            raise
+
+        return hold, confirmation
+
     def detail(self, hold):
         return self.client.get_ticket_reservation_detail(
             TicketReservationDetailRequest(hold if isinstance(hold, str) else hold.pnr_no)
